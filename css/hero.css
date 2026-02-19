@@ -1,0 +1,134 @@
+.hero-section {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    min-height: calc(100vh - 80px); /* Ocupa a tela toda menos a altura do header */
+    padding: 0 10vw;               /* Respiro nas laterais */
+    gap: 4rem;  
+    
+}
+
+.hero-text {
+    flex: 1; /* Faz o texto ocupar metade do espaço */
+}
+
+.intro-text {
+    font-size: 1.2rem;
+    color: var(--text-primary);
+}
+
+.main-title {
+    font-size: clamp(2.5rem, 8vw, 4rem); /* Tamanho fluido: cresce conforme a tela */
+    margin: 0.5rem 0;
+    color: var(--text-primary);
+}
+
+.role-text {
+    font-size: 1.5rem;
+    margin-bottom: 2rem;
+}
+
+.role-text span {
+    color: var(--accent-color); /* Sua cor de destaque */
+    font-weight: bold;
+}
+
+.quote {
+    font-style: italic;
+    opacity: 0.8;
+    margin-bottom: 2rem;
+    border-left: 3px solid var(--accent-color);
+    padding-left: 1rem;
+}
+
+.hero-img {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* Dê um espaço para o enfeite não cortar */
+    width: 26rem; 
+    height: 29rem;
+}
+
+.hero-img::before {
+    content: "";
+    position: absolute;
+    /* O enfeite ocupa o tamanho total do container (22rem) */
+    width: 100%;
+    height: 100%;
+    background: var(--accent-color);
+    z-index: -1;
+    /* Um blob bem exagerado para aparecer nas pontas */
+    border-radius: 40% 60% 70% 30% / 40% 40% 60% 50%;
+    opacity: 0.3;
+    /* Movendo um pouco para o lado para dar profundidade */
+    top: -0.5rem;
+    left: 0.5rem;
+}
+
+.hero-img img {
+    width: 27rem;
+    height: 27rem;
+    object-fit: cover;
+    
+    object-position: center -1%; 
+
+    border-radius: 30% 70% 70% 30% / 30% 30% 70% 70%;
+    border: 0.2rem solid var(--accent-color);
+}
+
+
+.social-icons {
+    display: flex;
+    gap: 1rem;
+    margin-top: 1.5rem;
+    
+}
+
+.social-icons a {
+    
+    font-size: 1.2rem; 
+    
+    width: 2.5rem; 
+    height: 2.5rem;
+    
+    
+    font-size: 1.2rem;  
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+
+/* Isso vai no final do seu hero.css */
+
+@media (max-width: 768px) {
+    .hero-section {
+        flex-direction: column-reverse; /* Coloca um em cima do outro */
+        justify-content: center;
+        text-align: center; /* Centraliza o texto no celular */
+        gap: 2rem;
+        padding: 2rem 5vw;
+    }
+
+    .social-icons {
+        justify-content: center; /* Centraliza os ícones sociais */
+    }
+
+    /* Opcional: Diminuir um pouco o título no celular */
+    .main-title {
+        font-size: 2.5rem;
+    }
+}
+
+/* Para telas MUITO pequenas (Mobile raiz), removemos a imagem */
+@media (max-width: 480px) {
+    .hero-img {
+        display: none; /* Adeus imagem em telas muito estreitas */
+    }
+    
+    .hero-section {
+        min-height: 70vh; /* Ajusta a altura já que não tem foto */
+    }
+}

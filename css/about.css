@@ -1,0 +1,74 @@
+.about-section {
+    padding: 5rem 10vw;
+    background-color: var(--bg-color); /* Onde o fundo é escuro */
+    min-height: 80vh;
+    display: flex;
+    align-items: center;
+    
+}
+
+.about-container {
+    display: flex;
+    align-items: center;
+    gap: 5rem;
+    flex-direction: row; /* Foto na esquerda, texto na direita */
+}
+
+/* Reutilizando o estilo da foto que você gostou */
+.about-img img {
+    width: 20rem;
+    height: 20rem;
+    object-fit: cover;
+    object-position: center 10%;
+    /* Aqui você pode usar uma moldura circular ou outro Blob */
+    border-radius: 50%; 
+    border: 0.2rem solid var(--accent-color);
+}
+
+.about-content {
+    flex: 1;
+}
+
+.section-title {
+    font-size: 2.5rem;
+    color: var(--accent-color);
+    margin-bottom: 1.5rem;
+}
+
+.about-text {
+    font-size: 1.1rem;
+    line-height: 1.8;
+    color: #ccc;
+    margin-bottom: 2rem;
+}
+
+/* Estilo do Botão */
+.btn-download {
+    display: inline-block;
+    padding: 0.8rem 2rem;
+    background-color: var(--accent-color);
+    color: #fff;
+    text-decoration: none;
+    border-radius: 0.5rem;
+    font-weight: bold;
+    transition: transform 0.3s ease, filter 0.3s ease;
+}
+
+.btn-download:hover {
+    transform: scale(1.05);
+    filter: brightness(1.2);
+}
+
+
+@media (max-width: 768px) {
+    .about-container {
+        flex-direction: column; /* Empilha: foto em cima, texto embaixo */
+        text-align: center;
+        gap: 3rem;
+    }
+
+    .about-img img {
+        width: 15rem; /* Diminui um pouco a foto no mobile */
+        height: 15rem;
+    }
+}

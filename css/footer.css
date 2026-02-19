@@ -1,0 +1,32 @@
+.main-footer {
+    display: flex;                  
+    justify-content: center;         
+    align-items: center;             
+    width: 100%;                     
+    background-color: #0a0a0a;       
+    padding: 2rem 0;                 
+}
+
+.footer-content {
+    display: flex;                   
+    flex-direction: column;          
+    align-items: center;             
+    gap: 1rem;                       
+}
+
+.footer-content p {
+    color: #888;
+    font-size: 0.9rem;
+}
+
+.footer-content strong {
+    color: var(--accent-color); /* O azul do seu nome no portfólio */
+}
+
+
+@media (min-width: 768px) {
+    .footer-content {
+        flex-direction: row;
+        justify-content: space-between;
+    }
+}

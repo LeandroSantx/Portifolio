@@ -1,0 +1,47 @@
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 5%;
+    
+}
+
+header nav ul {
+    display: flex;
+    gap: var(--nav-gap); /* Espaçamento entre os links */
+}
+
+header nav a {
+    color: var(--text-primary);
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+header nav a:hover {
+    color: var(--accent-color);
+}
+
+
+
+
+
+
+
+
+
+
+
+
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+        gap: 1rem;
+    }
+
+    header nav ul {
+        flex-direction: row; /* Mantém lado a lado */
+        flex-wrap: wrap;     /* Se não couber, ele quebra a linha sozinho */
+        justify-content: center;
+        gap: 1rem;
+    }
+}

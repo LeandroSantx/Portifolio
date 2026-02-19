@@ -1,0 +1,53 @@
+.skills-section {
+    padding: 5rem 10vw;
+    text-align: center;
+    background-color: var(--bg-color);
+}
+
+.skills-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap; /* Para os ícones quebrarem de linha no celular */
+    gap: 2rem;
+    margin-top: 3rem;
+}
+
+.skill-card {
+    background: rgba(255, 255, 255, 0.05); /* Fundo sutil */
+    padding: 2rem;
+    border-radius: 1rem;
+    width: 10rem;
+    transition: transform 0.3s ease, border-color 0.3s ease;
+    border: 1px solid transparent;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+}
+
+.skill-card:hover {
+    transform: translateY(-10px);
+    border-color: var(--accent-color);
+}
+
+.skill-card img {
+    width: 4rem; /* Tamanho do ícone */
+    height: auto;
+}
+
+.skill-card p {
+    font-weight: bold;
+    color: #ccc;
+}
+
+
+@media (max-width: 480px) {
+    .skill-card {
+        width: 8rem;
+        padding: 1.5rem;
+    }
+    
+    .skill-card img {
+        width: 3rem;
+    }
+}
